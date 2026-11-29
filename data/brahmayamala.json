@@ -22,6 +22,12 @@
       }
     ]
   },
+  "datingSummary": {
+    "note": {
+      "ru": "Для представленного позднего текста (FIP T522 / M00319; Мāтр̣пратишт̣хāтантра, а не Пичумата) цитируемые источники не дают надёжной даты сочинения или датированной рукописи.",
+      "en": "For the late text represented here (FIP T522 / M00319, the Mātṛpratiṣṭhātantra rather than the Picumata), the cited sources give no reliable composition date or dated manuscript."
+    }
+  },
   "dating": {
     "ru": {
       "title": "Датировка текста",

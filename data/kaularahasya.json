@@ -9,6 +9,30 @@
       {
         "type": "p",
         "text": "Позы: āлӣд̣ха (Кауларахасйа: электронный текст № M00326 библиотеки Muktabodha Indological Research Institute, набран с рукописи: Непальско-германский проект каталогизации рукописей, номер рукописи 1-257, номер микрофильма A-146/8; номер строки в этом файле: 2509), смотрите часть IV, раздел 5."
+      },
+      {
+        "type": "h2",
+        "text": "Отдельная рукопись в каталоге BORI: № 110"
+      },
+      {
+        "type": "p",
+        "html": "В каталоге BORI отдельно описана рукопись под названием <em>Kaularahasya</em>, приписанная там Taruṇi Ṛṣi. Запись № <strong>110</strong> занимает печатные страницы 127–128 (страницы цифрового просмотра 146–147). В поле <em>Age</em> на печатной странице 127 указано <q lang=\"en\">Sam. 1742</q>; колофон на печатной странице 128 повторяет год как <q lang=\"sa\">संवत् १७४२</q> и добавляет дату: 15-й день светлой половины месяца Вайшакха (полнолуние), пятница. <a href=\"https://jainqq.org/pagetext/Descriptive_Catalogue_Of_Manuscripts_Vol_16/018108/146\" target=\"_blank\" rel=\"noopener noreferrer\">Запись, печатная страница 127 / цифровая страница 146</a>; <a href=\"https://jainqq.org/pagetext/Descriptive_Catalogue_Of_Manuscripts_Vol_16/018108/147\" target=\"_blank\" rel=\"noopener noreferrer\">колофон, печатная страница 128 / цифровая страница 147</a>."
+      },
+      {
+        "type": "p",
+        "html": "Это отдельная BORI-рукопись, не NGMCP-список 1-257, указанный выше. Эра в записи не названа, поэтому переводить Samvat 1742 в год н. э. нельзя. Эта дата относится к рукописной копии, а не устанавливает дату сочинения."
+      },
+      {
+        "type": "h3",
+        "text": "Источник"
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "html": "<strong>[1]</strong> Har Datta Sharma, составитель, <em>Descriptive Catalogue of the Government Collections of Manuscripts deposited at the Bhandarkar Oriental Research Institute</em>, vol. XVI, pt. II, <em>Tantra</em> (Poona, 1976), запись № 110, печатные страницы 127–128 (страницы цифрового просмотра 146–147). <a href=\"https://jainqq.org/pagetext/Descriptive_Catalogue_Of_Manuscripts_Vol_16/018108/4\" target=\"_blank\" rel=\"noopener noreferrer\">Титульный лист</a>; <a href=\"https://jainqq.org/pagetext/Descriptive_Catalogue_Of_Manuscripts_Vol_16/018108/146\" target=\"_blank\" rel=\"noopener noreferrer\">с. 127</a>; <a href=\"https://jainqq.org/pagetext/Descriptive_Catalogue_Of_Manuscripts_Vol_16/018108/147\" target=\"_blank\" rel=\"noopener noreferrer\">с. 128</a>."
+          }
+        ]
       }
     ],
     "en": [
@@ -19,6 +43,30 @@
       {
         "type": "p",
         "text": "Iconography: ālīḍha, a standing combat stance (Kaularahasya: Muktabodha e-text no. M00326, NGMCP manuscript 1-257, reel A-146/8, file line 2509; Part IV, section 5)."
+      },
+      {
+        "type": "h2",
+        "text": "Separate BORI manuscript witness: entry no. 110"
+      },
+      {
+        "type": "p",
+        "html": "The BORI catalogue separately describes a manuscript under the title <em>Kaularahasya</em>, attributed there to Taruṇi Ṛṣi. Entry no. <strong>110</strong> is on printed pp. 127–128 (digital viewer pp. 146–147). Under <em>Age</em>, p. 127 reads <q lang=\"en\">Sam. 1742</q>; the colophon on p. 128 repeats the year as <q lang=\"sa\">संवत् १७४२</q> and gives Vaiśākha śukla 15, a Friday. <a href=\"https://jainqq.org/pagetext/Descriptive_Catalogue_Of_Manuscripts_Vol_16/018108/146\" target=\"_blank\" rel=\"noopener noreferrer\">Entry, printed p. 127 / digital p. 146</a>; <a href=\"https://jainqq.org/pagetext/Descriptive_Catalogue_Of_Manuscripts_Vol_16/018108/147\" target=\"_blank\" rel=\"noopener noreferrer\">colophon, printed p. 128 / digital p. 147</a>."
+      },
+      {
+        "type": "p",
+        "html": "This is a separate BORI manuscript, not the NGMCP witness 1-257 cited above. The era is not specified, so Samvat 1742 should not be converted to a CE year. This date belongs to the manuscript copy; it does not establish the composition date."
+      },
+      {
+        "type": "h3",
+        "text": "Source"
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "html": "<strong>[1]</strong> Har Datta Sharma, comp., <em>Descriptive Catalogue of the Government Collections of Manuscripts deposited at the Bhandarkar Oriental Research Institute</em>, vol. XVI, pt. II, <em>Tantra</em> (Poona, 1976), entry no. 110, printed pp. 127–128 (digital viewer pp. 146–147). <a href=\"https://jainqq.org/pagetext/Descriptive_Catalogue_Of_Manuscripts_Vol_16/018108/4\" target=\"_blank\" rel=\"noopener noreferrer\">Title page</a>; <a href=\"https://jainqq.org/pagetext/Descriptive_Catalogue_Of_Manuscripts_Vol_16/018108/146\" target=\"_blank\" rel=\"noopener noreferrer\">p. 127</a>; <a href=\"https://jainqq.org/pagetext/Descriptive_Catalogue_Of_Manuscripts_Vol_16/018108/147\" target=\"_blank\" rel=\"noopener noreferrer\">p. 128</a>."
+          }
+        ]
       }
     ]
   }

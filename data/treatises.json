@@ -152,8 +152,8 @@
     "en": "Haṭhatattvakaumudī"
    },
    "subtitle": {
-    "ru": "глава 7 · Athāsanāni · пятнадцать āсан",
-    "en": "chapter 7 · Athāsanāni · fifteen āsanas"
+    "ru": "XVIII век (общая оценка) · глава 7 · Athāsanāni · пятнадцать āсан",
+    "en": "18th century (broad dating) · chapter 7 · Athāsanāni · fifteen āsanas"
    },
    "tradition": {
     "ru": "хат̣ха-йога",
@@ -166,6 +166,92 @@
    "pdf": {
     "ru": "sources/Hathatattvakaumudi_Chapter_7_Critical_Edition_RU.pdf",
     "en": "sources/Hathatattvakaumudi_Chapter_7_Critical_Edition_EN.pdf"
+   },
+   "datingSummary": {
+    "note": {
+     "ru": "Текст обычно относят к XVIII веку; точная дата составления не установлена. SOI 4235 датирована 1847 г. — это дата списка, не текста. VS 1846 / около 1789 г. относится к двум отдельным записям из Вāрāн̣асӣ; их идентификация и номера в каталогах расходятся.",
+     "en": "The text is generally placed in the 18th century; no exact composition date is established. SOI 4235 is dated 1847 CE—a copy date, not the text’s date. VS 1846 / c. 1789 belongs to two separate Vārāṇasī catalogue entries whose identifications and catalogue numbers are inconsistent."
+    },
+    "groups": [
+     {
+      "title": {
+       "ru": "Составление текста",
+       "en": "Composition of the text"
+      },
+      "label": {
+       "ru": "Источник",
+       "en": "Source"
+      },
+      "items": [
+       {
+        "who": {
+         "ru": "Джейсон Бёрч",
+         "en": "Jason Birch"
+        },
+        "when": {
+         "ru": "XVIII век; условная рамка — середина XVII — середина XVIII века",
+         "en": "18th century; conditional range from the mid-17th to the mid-18th century"
+        },
+        "whenNote": {
+         "ru": "Birch, The Amanaska: King of All Yogas (DPhil thesis, Oxford, 2013), раздел о Haṭhatattvakaumudī; Birch 2020, таблица 19.1.",
+         "en": "Birch, The Amanaska: King of All Yogas (DPhil thesis, Oxford, 2013), discussion of the Haṭhatattvakaumudī; Birch 2020, table 19.1."
+        },
+        "work": {
+         "ru": "Средняя XVII — середина XVIII века — условная рамка для литературной деятельности Сундарадевы, зависящая от относительной датировки источников и спорной записи VS 1846; это не установленная дата сочинения.",
+         "en": "The mid-17th to mid-18th-century range is a conditional estimate for Sundaradeva’s literary activity, dependent on the relative dating of sources and the disputed VS 1846 record; it is not an established composition date."
+        }
+       }
+      ]
+     },
+     {
+      "title": {
+       "ru": "Даты рукописей — не даты текста",
+       "en": "Manuscript dates—not the text’s date"
+      },
+      "label": {
+       "ru": "Источник",
+       "en": "Source"
+      },
+      "items": [
+       {
+        "who": {
+         "ru": "SOI, Уджайн, Acc. 4235",
+         "en": "SOI, Ujjain, Acc. 4235"
+        },
+        "when": {
+         "ru": "VS 1904 / 1847 г. н. э.",
+         "en": "VS 1904 / 1847 CE"
+        },
+        "whenNote": {
+         "ru": "Gharote et al. 2007, введение, с. i–ii; дата приведена в описании списка.",
+         "en": "Gharote et al. 2007, introduction, pp. i–ii; date reported in the manuscript description."
+        },
+        "work": {
+         "ru": "Дата копии, а не сочинения Haṭhatattvakaumudī.",
+         "en": "Copy date, not the composition date of the Haṭhatattvakaumudī."
+        }
+       },
+       {
+        "who": {
+         "ru": "Две записи Sanskrit College, Вāрāн̣асӣ",
+         "en": "Two Sanskrit College entries, Vārāṇasī"
+        },
+        "when": {
+         "ru": "VS 1846 / около 1789 г. н. э.",
+         "en": "VS 1846 / c. 1789 CE"
+        },
+        "whenNote": {
+         "ru": "Kaivalyadhama, Descriptive Catalogue of Yoga Manuscripts (2005), с. 494–495; Birch 2013.",
+         "en": "Kaivalyadhama, Descriptive Catalogue of Yoga Manuscripts (2005), pp. 494–495; Birch 2013."
+        },
+        "work": {
+         "ru": "Отдельные каталожные записи, не SOI 4235; их номера и идентификация расходятся и требуют сверки.",
+         "en": "Separate catalogue entries, not SOI 4235; their numbers and identification are inconsistent and need checking."
+        }
+       }
+      ]
+     }
+    ]
    }
   },
   {

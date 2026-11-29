@@ -22,6 +22,12 @@
       }
     ]
   },
+  "datingSummary": {
+    "note": {
+      "ru": "В цитируемых здесь источниках не указаны надёжная дата сочинения или датированная рукопись; датировка текста остаётся неустановленной.",
+      "en": "The sources cited here give neither a reliable composition date nor a dated manuscript; the text’s date therefore remains unestablished."
+    }
+  },
   "dating": {
     "ru": {
       "title": "Датировка текста",

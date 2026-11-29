@@ -22,6 +22,12 @@
       }
     ]
   },
+  "datingSummary": {
+    "note": {
+      "ru": "Для южноиндийской редакции в 68 паталах (GOM M00248) цитируемые здесь материалы не дают надёжной даты текста или датированной рукописи.",
+      "en": "For the South Indian recension in 68 paṭalas (GOM M00248), the material cited here provides no reliable date for the text or a dated manuscript."
+    }
+  },
   "dating": {
     "ru": {
       "title": "Датировка текста",

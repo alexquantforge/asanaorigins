@@ -847,180 +847,116 @@
  },
  "dating": {
   "ru": {
-   "title": "1.2. Проблема датировки текста: аргументы и научная дискуссия",
+   "title": "Датировка Haṭhatattvakaumudī",
    "blocks": [
     {
      "type": "p",
-     "text": "Вопрос хронологической локализации «Хат̣хататтвакаумудӣ» исследовался ведущими санскритологами и историками йоги:"
+     "text": "Точная дата составления не установлена. Исследователи обычно относят Haṭhatattvakaumudī к XVIII веку. Более узкую рамку нельзя выдавать за точный год: она зависит от датировки источников Сундарадевы и от спорных каталожных записей."
     },
     {
-     "type": "h4",
-     "text": "1. Аргументы д-ра М. Л. Гхароте (M. L. Gharote) и д-ра М. Венката Редди (M. Venkata Reddy):"
+     "type": "h3",
+     "text": "Рабочая датировка в исследованиях"
     },
     {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      {
-       "html": "Terminus post quem (нижняя граница): В тексте Сундарадева прямо цитирует сочинения второй половины и конца XVII века:",
-       "level": 1
-      },
-      {
-       "html": "«Хат̣харатнāвалӣ» (Haṭharatnāvalī) Ш́рӣнивāсы (Śrīnivāsa), написанную около 1670–1695 гг. н. э. Сундарадева заимствует из нее терминологию, перечни āсан и цитирует стихи;",
-       "level": 1
-      },
-      {
-       "html": "«Кумбхакападдхати» (Kumbhakapaddhati) Рагхувӣры (Raghuvīra), датируемую концом XVII — рубежом XVIII века;",
-       "level": 1
-      },
-      {
-       "html": "«Йогачандрикā» (Yogacandrikā) и «Йогачинтāман̣и» (Yogacintāmaṇi) Ш́ивāнанды Сарасватӣ.",
-       "level": 1
-      },
-      {
-       "html": "Terminus ante quem (верхняя граница): Старейшая и наиболее полная дошедшая до нас рукопись (MS. No. 4235, Scindia Oriental Institute, Ujjain) содержит колофон переписчика с точной датой завершения работы: Сам̣ват 1846 (Викрама Сам̣ват), месяц Вайшāкха, темная половина, 10-й титхи, вторник, что соответствует апрелю-маю 1789 года н. э.",
-       "level": 1
-      },
-      {
-       "html": "Вывод Гхароте: Трактат был создан в период между 1700 и 1750 гг. н. э. (первая половина XVIII века).",
-       "level": 1
-      }
+     "type": "p",
+     "text": "Джейсон Бёрч относит Haṭhatattvakaumudī к XVIII веку. В диссертации он обсуждает относительный terminus post quem по Haṭharatnāvalī и возможный terminus ante quem по каталожным рукописям. Если запись VS 1846 и идентификация рукописей верны, для литературной деятельности Сундарадевы можно условно предложить рамку от середины XVII до середины XVIII века. Бёрч отдельно предупреждает о расхождениях в каталожных номерах; это условная реконструкция, а не установленный интервал сочинения."
+    },
+    {
+     "type": "p",
+     "text": "Birch, The Amanaska: King of All Yogas (DPhil thesis, Oxford, 2013), раздел о Haṭhatattvakaumudī и обсуждение, связанное с примечанием 688; Birch 2020, таблица 19.1 (Haṭhatattvakaumudī, XVIII век)."
+    },
+    {
+     "type": "h3",
+     "text": "Рукописные даты и дата текста"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Свидетель или запись",
+       "Сообщённая дата",
+       "Что именно датировано"
+      ],
+      [
+       "SOI, Ujjain, Acc. 4235",
+       "VS 1904 / 1847 г. н. э. (введение к изданию)",
+       "Копия; не дата сочинения"
+      ],
+      [
+       "Две записи Sanskrit College, Vārāṇasī",
+       "VS 1846 / около 1789 г. н. э. (каталог Kaivalyadhama, 2005, с. 494–495)",
+       "Отдельные каталожные записи; номера и идентификация спорны"
+      ]
      ]
     },
     {
-     "type": "h4",
-     "text": "2. Текстологические аргументы Джейсона Бёрча (Jason Birch, Oxford University / Haṭha Yoga Project):"
+     "type": "p",
+     "text": "В исходном исследовательском досье VS 1846 / 1789 г. было ошибочно приписано рукописи SOI 4235. Введение к изданию датирует SOI 4235 VS 1904 / 1847 г.; VS 1846 / около 1789 г. относится к двум отдельным записям из Вāрāн̣асӣ. Их соответствие конкретным сохранившимся рукописям требует проверки."
     },
     {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      {
-       "html": "Д-р Джейсон Бёрч обращает внимание на то, что «Хат̣хататтвакаумудӣ» представляет собой вершину так называемой «эпохи энциклопедизма» в йоге. Этот жанр всеобъемлющих сводов (компендиумов), синтезирующих сотни более ранних источников (от древних упанишад и тантра-ш́āстр до позднесредневековых манускриптов), расцвел в брахманских центрах Северной Индии (прежде всего в Вāрāн̣асӣ) именно в первой половине XVIII столетия.",
-       "level": 1
-      },
-      {
-       "html": "Бёрч подчеркивает, что язык Сундарадевы отражает переходную стадию позднеклассического санскрита с элементами научной медицинской терминологии Нового времени.",
-       "level": 1
-      }
-     ]
+     "type": "p",
+     "text": "В прежнем досье Гхароте также приписывалась точная дата создания 1700–1750 гг. В проверенных местах издания и обсуждения Бёрча не удалось подтвердить такую прямую формулировку; этот интервал не следует представлять как установленный вывод Гхароте."
     },
     {
-     "type": "h4",
-     "text": "3. Иконографические и структурные штудии Гудрун Бюнеманн (Gudrun Bühnemann):"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      {
-       "html": "Профессор Бюнеманн исследовала эволюцию списков āсан в индийской традиции. В главе 7 «Хат̣хататтвакаумудӣ» Сундарадева воспроизводит канонический костяк из 15 āсан (восходящий к 1-й главе «Хат̣хапрадӣпики» Сватмāрāмы), однако переосмысляет их в свете терапевтической методологии и добавляет уникальные модификации (например, йонйāсана как высшая модификация сиддхāсаны, специфика дыхания при падмāсане и др.). Это знаменует этап систематизации практик перед бурным расцветом более обширных перечней āсан (84 и более) в конце XVIII — начале XIX века.",
-       "level": 1
-      }
-     ]
-    },
-    {
-     "type": "h4",
-     "text": "4. Социологический анализ Марка Синглтона (Mark Singleton):"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      {
-       "html": "Марк Синглтон отмечает, что фигура Сундарадевы знаменует собой уникальный синтез двух сословий: практикующего йогина традиции натхов и высокообразованного пандита-вайдьи. Такой симбиоз был возможен именно в космополитическом Вāрāн̣асӣ XVIII века, где традиции хат̣ха-йоги были интегрированы в систему ортодоксальной науки о здоровье и долголетии.",
-       "level": 1
-      }
-     ]
+     "type": "p",
+     "text": "<strong>Итог.</strong> Осторожная общая датировка текста — XVIII век. Середина XVII — середина XVIII века — условная реконструкция по относительным и рукописным данным. Ни точный год, ни более узкий общепринятый интервал сочинения не установлены."
     }
    ]
   },
   "en": {
-   "title": "1.2. The Chronological Problem: Scholarly Arguments and Dating Debate",
+   "title": "Dating the Haṭhatattvakaumudī",
    "blocks": [
     {
      "type": "p",
-     "text": "The historical dating of the Haṭhatattvakaumudī has been examined by leading Sanskritists and historians of yoga:"
+     "text": "No exact composition date has been established. Scholars generally place the Haṭhatattvakaumudī in the 18th century. A narrower range should not be presented as an exact year: it depends on the dating of Sundaradeva’s sources and on disputed catalogue records."
     },
     {
-     "type": "h4",
-     "text": "1. Arguments of Dr. M. L. Gharote and Dr. M. Venkata Reddy (Critical Edition, 2007):"
+     "type": "h3",
+     "text": "Working scholarly dating"
     },
     {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      {
-       "html": "Terminus post quem (Earliest possible date): Sundaradeva directly cites late seventeenth-century works:",
-       "level": 1
-      },
-      {
-       "html": "«Haṭharatnāvalī» (Haṭharatnāvalī) by Śrīnivāsa (Śrīnivāsa), composed circa 1670–1695 CE. Sundaradeva adopts its specialized terminology, āsana lists, and quotes its verses;",
-       "level": 1
-      },
-      {
-       "html": "«Kumbhakapaddhati» (Kumbhakapaddhati) by Raghuvīra (Raghuvīra), datable to the late seventeenth or early eighteenth century;",
-       "level": 1
-      },
-      {
-       "html": "«Yogacandrikā» (Yogacandrikā) and «Yogacintāmaṇi» (Yogacintāmaṇi) by Śivānanda Sarasvatī.",
-       "level": 1
-      },
-      {
-       "html": "Terminus ante quem (Latest possible date): The oldest and only complete dated manuscript witness (MS. No. 4235, Scindia Oriental Institute, Ujjain) preserves a scribal colophon with the exact date of completion: Saṃvat 1846 (Vikrama Saṃvat), month of Vaiśākha, dark fortnight, 10th tithi, Tuesday, corresponding to April–May 1789 CE.",
-       "level": 1
-      },
-      {
-       "html": "Gharote's Conclusion: The treatise was composed between 1700 and 1750 CE (first half of the eighteenth century).",
-       "level": 1
-      }
+     "type": "p",
+     "text": "Jason Birch places the Haṭhatattvakaumudī in the 18th century. In his thesis he discusses a relative terminus post quem from the Haṭharatnāvalī and a possible terminus ante quem from catalogue manuscripts. If the VS 1846 record and manuscript identifications are correct, the literary activity of Sundaradeva can conditionally be placed between the mid-17th and mid-18th centuries. Birch separately warns of discrepancies in catalogue numbers; this is a conditional reconstruction, not an established composition interval."
+    },
+    {
+     "type": "p",
+     "text": "Birch, The Amanaska: King of All Yogas (DPhil thesis, Oxford, 2013), discussion of the Haṭhatattvakaumudī and the argument associated with n. 688; Birch 2020, table 19.1 (Haṭhatattvakaumudī, 18th c.)."
+    },
+    {
+     "type": "h3",
+     "text": "Manuscript dates and the date of the text"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Witness or record",
+       "Reported date",
+       "What is dated"
+      ],
+      [
+       "SOI, Ujjain, Acc. 4235",
+       "VS 1904 / 1847 CE (edition introduction)",
+       "The copy; not the composition"
+      ],
+      [
+       "Two Sanskrit College, Vārāṇasī entries",
+       "VS 1846 / c. 1789 CE (Kaivalyadhama catalogue, 2005, pp. 494–495)",
+       "Separate catalogue entries; numbers and identification are disputed"
+      ]
      ]
     },
     {
-     "type": "h4",
-     "text": "2. Textological Arguments of Dr. Jason Birch (Oxford University / Haṭha Yoga Project):"
+     "type": "p",
+     "text": "The supplied research dossier incorrectly assigned VS 1846 / 1789 to SOI 4235. The edition introduction dates SOI 4235 to VS 1904 / 1847; VS 1846 / c. 1789 belongs to two separate Vārāṇasī entries. Their relation to specific surviving manuscripts requires verification."
     },
     {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      {
-       "html": "Dr. Jason Birch points out that the Haṭhatattvakaumudī epitomizes the late medieval \"encyclopedic turn\" in yoga. This genre of comprehensive compendia, synthesizing hundreds of earlier sources (from Upaniṣads and Tantras to late medieval paddhatis), flourished among the scholarly Brahmin milieus of Vārāṇasī precisely in the first half of the eighteenth century.",
-       "level": 1
-      },
-      {
-       "html": "Birch underscores that Sundaradeva's Sanskrit exhibits late classical syntax infused with the scientific medical lexicon of early modern India.",
-       "level": 1
-      }
-     ]
+     "type": "p",
+     "text": "The earlier dossier also attributed a precise composition date of 1700–1750 to Gharote. That direct formulation could not be verified in the checked passages of the edition or Birch’s discussion, so the interval should not be presented as Gharote’s established conclusion."
     },
     {
-     "type": "h4",
-     "text": "3. Iconographic and Structural Analysis of Prof. Gudrun Bühnemann:"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      {
-       "html": "Prof. Bühnemann examined the evolution of āsana classification schemes in Indian traditions. In Chapter 7 of the Haṭhatattvakaumudī, Sundaradeva retains the canonical core of 15 postures (inherited from Chapter 1 of Svātmārāma's Haṭhapradīpikā), yet reinterprets them within a therapeutic methodology and introduces distinctive technical nuances (e.g., yonyāsana as an advanced modification of siddhāsana, specialized breath management during padmāsana). This marks a systematic transition before the proliferation of vast catalogs of 84 or more āsanas in late eighteenth- and nineteenth-century manuals.",
-       "level": 1
-      }
-     ]
-    },
-    {
-     "type": "h4",
-     "text": "4. Sociological Synthesis by Dr. Mark Singleton:"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      {
-       "html": "Mark Singleton emphasizes that Sundaradeva represents a notable synthesis of two social roles: the practicing yoga adept and the high-caste, university-educated vaidya-paṇḍita. Such integration was characteristic of cosmopolitan Vārāṇasī in the eighteenth century, where Haṭha yoga techniques were absorbed into the orthodox curriculum of health, longevity, and therapeutics.",
-       "level": 1
-      }
-     ]
+     "type": "p",
+     "text": "<strong>Conclusion.</strong> The cautious broad dating of the text is the 18th century. The mid-17th to mid-18th-century range is a conditional reconstruction from relative and manuscript evidence. Neither an exact year nor a narrower generally accepted composition interval has been established."
     }
    ]
   }
@@ -11486,5 +11422,91 @@
     ]
    }
   }
- ]
+ ],
+ "datingSummary": {
+  "note": {
+   "ru": "Текст обычно относят к XVIII веку; точная дата составления не установлена. SOI 4235 датирована 1847 г. — это дата списка, не текста. VS 1846 / около 1789 г. относится к двум отдельным записям из Вāрāн̣асӣ; их идентификация и номера в каталогах расходятся.",
+   "en": "The text is generally placed in the 18th century; no exact composition date is established. SOI 4235 is dated 1847 CE—a copy date, not the text’s date. VS 1846 / c. 1789 belongs to two separate Vārāṇasī catalogue entries whose identifications and catalogue numbers are inconsistent."
+  },
+  "groups": [
+   {
+    "title": {
+     "ru": "Составление текста",
+     "en": "Composition of the text"
+    },
+    "label": {
+     "ru": "Источник",
+     "en": "Source"
+    },
+    "items": [
+     {
+      "who": {
+       "ru": "Джейсон Бёрч",
+       "en": "Jason Birch"
+      },
+      "when": {
+       "ru": "XVIII век; условная рамка — середина XVII — середина XVIII века",
+       "en": "18th century; conditional range from the mid-17th to the mid-18th century"
+      },
+      "whenNote": {
+       "ru": "Birch, The Amanaska: King of All Yogas (DPhil thesis, Oxford, 2013), раздел о Haṭhatattvakaumudī; Birch 2020, таблица 19.1.",
+       "en": "Birch, The Amanaska: King of All Yogas (DPhil thesis, Oxford, 2013), discussion of the Haṭhatattvakaumudī; Birch 2020, table 19.1."
+      },
+      "work": {
+       "ru": "Средняя XVII — середина XVIII века — условная рамка для литературной деятельности Сундарадевы, зависящая от относительной датировки источников и спорной записи VS 1846; это не установленная дата сочинения.",
+       "en": "The mid-17th to mid-18th-century range is a conditional estimate for Sundaradeva’s literary activity, dependent on the relative dating of sources and the disputed VS 1846 record; it is not an established composition date."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "ru": "Даты рукописей — не даты текста",
+     "en": "Manuscript dates—not the text’s date"
+    },
+    "label": {
+     "ru": "Источник",
+     "en": "Source"
+    },
+    "items": [
+     {
+      "who": {
+       "ru": "SOI, Уджайн, Acc. 4235",
+       "en": "SOI, Ujjain, Acc. 4235"
+      },
+      "when": {
+       "ru": "VS 1904 / 1847 г. н. э.",
+       "en": "VS 1904 / 1847 CE"
+      },
+      "whenNote": {
+       "ru": "Gharote et al. 2007, введение, с. i–ii; дата приведена в описании списка.",
+       "en": "Gharote et al. 2007, introduction, pp. i–ii; date reported in the manuscript description."
+      },
+      "work": {
+       "ru": "Дата копии, а не сочинения Haṭhatattvakaumudī.",
+       "en": "Copy date, not the composition date of the Haṭhatattvakaumudī."
+      }
+     },
+     {
+      "who": {
+       "ru": "Две записи Sanskrit College, Вāрāн̣асӣ",
+       "en": "Two Sanskrit College entries, Vārāṇasī"
+      },
+      "when": {
+       "ru": "VS 1846 / около 1789 г. н. э.",
+       "en": "VS 1846 / c. 1789 CE"
+      },
+      "whenNote": {
+       "ru": "Kaivalyadhama, Descriptive Catalogue of Yoga Manuscripts (2005), с. 494–495; Birch 2013.",
+       "en": "Kaivalyadhama, Descriptive Catalogue of Yoga Manuscripts (2005), pp. 494–495; Birch 2013."
+      },
+      "work": {
+       "ru": "Отдельные каталожные записи, не SOI 4235; их номера и идентификация расходятся и требуют сверки.",
+       "en": "Separate catalogue entries, not SOI 4235; their numbers and identification are inconsistent and need checking."
+      }
+     }
+    ]
+   }
+  ]
+ }
 }

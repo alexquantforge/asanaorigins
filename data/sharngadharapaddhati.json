@@ -51,6 +51,12 @@
    }
   ]
  },
+ "datingSummary": {
+  "note": {
+   "ru": "Колофон связывает составление антологии с 1420 годом эры Викрама; обычно эту дату пересчитывают как 1363 год нашей эры, хотя календарный отсчёт может охватывать 1363–1364 годы.",
+   "en": "A colophon dates the anthology’s compilation to Vikrama Saṃvat 1420, usually converted to 1363 CE; depending on the calendar boundary, the conversion can span 1363–64."
+  }
+ },
  "dating": {
   "ru": {
    "title": "ЧАСТЬ I. ИСЧЕРПЫВАЮЩЕЕ ОБОСНОВАНИЕ ДАТИРОВКИ (1363 Г. Н. Э.)",
